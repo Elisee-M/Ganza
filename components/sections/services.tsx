@@ -21,7 +21,7 @@ const services = [
   {
     icon: PackageCheck,
     title: "Pickup in Musanze",
-    body: "We do not offer delivery yet. Orders are collected from the shop in Musanze District.",
+    body: "We do not offer delivery yet. Orders are collected from the shop in Musanze.",
   },
 ];
 
@@ -32,7 +32,7 @@ export function Services() {
         <SectionHeading
           eyebrow="Before and after the sale"
           title="Help after the sale"
-          description="We are a retail shop in Musanze District, open 24/7. This is what we can actually do."
+          description="We are a retail shop in Musanze, open 24/7. This is what we can actually do."
         />
 
         <ul className="mt-9 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
