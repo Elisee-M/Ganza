@@ -119,7 +119,7 @@ export function ShopBrowser({ baseCategory }: ShopBrowserProps) {
               {formatCount(results.length, "product")}
               {baseCategory ? ` in ${getCategory(baseCategory)?.name ?? "this category"}` : " found"}
             </p>
-            <div className="flex items-center gap-3">
+            <div className="flex w-full flex-wrap items-center gap-3 sm:w-auto">
               <button
                 type="button"
                 onClick={() => setFiltersOpen(true)}
