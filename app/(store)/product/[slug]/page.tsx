@@ -162,11 +162,11 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 <tr key={spec.label} className="border-b border-line">
                   <th
                     scope="row"
-                    className="w-2/5 py-3 pr-4 text-left font-medium text-muted"
+                    className="w-2/5 break-words py-3 pr-4 text-left font-medium text-muted"
                   >
                     {spec.label}
                   </th>
-                  <td className="py-3 text-ink">{spec.value}</td>
+                  <td className="break-words py-3 text-ink">{spec.value}</td>
                 </tr>
               ))}
             </tbody>
@@ -180,7 +180,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <div className="mt-4">
             <Disclosure title="Delivery & pickup" defaultOpen>
               We do not offer delivery yet. Items are collected from our shop
-              in Musanze District, Rwanda. Message us on WhatsApp to check
+              in Musanze, Rwanda. Message us on WhatsApp to check
               stock before you come in.
             </Disclosure>
             <Disclosure title="Warranty & returns">
