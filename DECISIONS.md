@@ -23,7 +23,8 @@ storefront build. Phase 0 + Phase 1 only, per `MIRROR.md`.
 
 ## Owner-confirmed details (2026-12-10)
 
-- **Location:** Musanze District, Rwanda (no street address supplied yet).
+- **Location:** Musanze, Rwanda (no street address supplied yet; use this
+  short form everywhere on the site).
 - **WhatsApp:** 0791725886 → `250791725886` for `wa.me` links.
 - **Phone:** +250 788 254 690.
   - Assumption: numbers assigned in the order listed by the owner
@@ -90,7 +91,7 @@ codebase, dependencies, or routes.
 
 ## Open questions for the owner (from MIRROR.md §15)
 
-Answered 2026-12-10: location (Musanze District, Rwanda), WhatsApp and
+Answered 2026-12-10: location (Musanze, Rwanda), WhatsApp and
 phone numbers, 24/7 hours, no delivery yet, no warranty page yet, retail
 only, RWF, English only, no domain yet, social links later.
 
