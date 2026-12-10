@@ -85,7 +85,7 @@ export default function AboutPage() {
                 what is in stock today.
               </p>
               <p>
-                You can find us in Musanze District, Rwanda. We are open 24/7,
+                You can find us in Musanze, Rwanda. We are open 24/7,
                 and we are a retail shop — we do not offer delivery yet, so
                 orders are collected in store.
               </p>
