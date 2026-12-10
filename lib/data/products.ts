@@ -1,0 +1,822 @@
+/**
+ * SAMPLE / DEMONSTRATION DATA ONLY
+ *
+ * These products, prices, and stock levels are illustrative content for the
+ * Phase 1 storefront review. They are not live inventory. Availability and
+ * final prices are confirmed with the shop before any order is placed.
+ */
+
+import type { Product } from "@/lib/types/catalog";
+
+export const products: Product[] = [
+  // ---------------------------------------------------------------- Computers
+  {
+    id: "hp-15s",
+    slug: "hp-15s-laptop",
+    name: "HP 15s Laptop",
+    brand: "HP",
+    category: "computers",
+    price: 585000,
+    currency: "RWF",
+    condition: "new",
+    stock: 4,
+    image: "/images/products/hp-15s-laptop.jpg",
+    imageAlt: "Representative image of a silver laptop open on a desk",
+    shortDescription:
+      "A dependable 15-inch laptop for study, office work, and everyday browsing.",
+    description:
+      "The HP 15s is the kind of laptop we recommend to students and office workers who need the basics done well. The 15.6-inch screen is comfortable for long documents, the keyboard has a proper number pad, and the battery lasts through a normal working day.",
+    highlights: [
+      "15.6-inch Full HD display",
+      "Comfortable keyboard with number pad",
+      "Everyday battery life for work and study",
+    ],
+    specs: [
+      { label: "Processor", value: "Intel Core i5, 12th generation" },
+      { label: "Memory", value: "8 GB DDR4" },
+      { label: "Storage", value: "512 GB SSD" },
+      { label: "Display", value: "15.6-inch Full HD" },
+      { label: "Operating system", value: "Windows 11 Home" },
+    ],
+    isFeatured: true,
+  },
+  {
+    id: "dell-inspiron-desktop",
+    slug: "dell-inspiron-desktop",
+    name: "Dell Inspiron Desktop",
+    brand: "Dell",
+    category: "computers",
+    price: 719000,
+    currency: "RWF",
+    condition: "new",
+    stock: 2,
+    image: "/images/products/dell-inspiron-desktop.jpg",
+    imageAlt: "Representative image of a compact desktop computer and monitor",
+    shortDescription:
+      "A compact desktop for a home office, reception desk, or small business.",
+    description:
+      "A tidy desktop that leaves room on the desk for actual work. It handles office software, browsing, and light photo editing without fuss, and the case is simple to open if you want to add memory or a second drive later.",
+    highlights: [
+      "Compact case for a small desk",
+      "Enough power for office and study work",
+      "Easy to open for future upgrades",
+    ],
+    specs: [
+      { label: "Processor", value: "Intel Core i5, 13th generation" },
+      { label: "Memory", value: "16 GB DDR4" },
+      { label: "Storage", value: "512 GB SSD" },
+      { label: "Ports", value: "USB-C, USB-A, HDMI, Ethernet" },
+      { label: "Operating system", value: "Windows 11 Pro" },
+    ],
+    isFeatured: true,
+  },
+  {
+    id: "lenovo-ideapad-slim",
+    slug: "lenovo-ideapad-slim-3",
+    name: "Lenovo IdeaPad Slim 3",
+    brand: "Lenovo",
+    category: "computers",
+    price: 638000,
+    currency: "RWF",
+    condition: "new",
+    stock: 0,
+    image: "/images/products/lenovo-ideapad-slim-3.jpg",
+    imageAlt: "Representative image of a slim laptop on a light surface",
+    shortDescription:
+      "A light 14-inch laptop that is easy to carry between home, work, and campus.",
+    description:
+      "The IdeaPad Slim 3 keeps the weight down without making the screen feel cramped. It is a good fit for people who carry a laptop every day and mainly need documents, email, and a browser.",
+    highlights: [
+      "Light enough for a daily commute",
+      "14-inch display with narrow bezels",
+      "Fast charging over USB-C",
+    ],
+    specs: [
+      { label: "Processor", value: "AMD Ryzen 5" },
+      { label: "Memory", value: "8 GB LPDDR5" },
+      { label: "Storage", value: "256 GB SSD" },
+      { label: "Display", value: "14-inch Full HD" },
+      { label: "Weight", value: "Approximately 1.4 kg" },
+    ],
+  },
+  {
+    id: "monitor-24-ips",
+    slug: "24-inch-ips-monitor",
+    name: '24" IPS Monitor',
+    brand: "Dell",
+    category: "computers",
+    price: 243500,
+    currency: "RWF",
+    condition: "new",
+    stock: 6,
+    image: "/images/products/monitor-24-ips.jpg",
+    imageAlt: "Representative image of a 24-inch monitor on a desk",
+    shortDescription:
+      "A 24-inch Full HD monitor with an IPS panel and a stand that adjusts.",
+    description:
+      "A sensible second screen for a laptop or a desktop setup. The IPS panel keeps colours steady when you look from an angle, and the stand height adjustment helps you sit comfortably rather than perch.",
+    highlights: [
+      "Full HD IPS panel with wide viewing angles",
+      "Adjustable height and tilt",
+      "HDMI and DisplayPort inputs",
+    ],
+    specs: [
+      { label: "Size", value: "23.8 inches" },
+      { label: "Resolution", value: "1920 x 1080" },
+      { label: "Panel", value: "IPS, 75 Hz" },
+      { label: "Ports", value: "1x HDMI, 1x DisplayPort" },
+      { label: "VESA mount", value: "100 x 100 mm" },
+    ],
+  },
+  {
+    id: "logitech-mk270",
+    slug: "logitech-mk270-keyboard-mouse",
+    name: "Logitech MK270 Keyboard & Mouse",
+    brand: "Logitech",
+    category: "computers",
+    price: 45500,
+    currency: "RWF",
+    condition: "new",
+    stock: 9,
+    image: "/images/products/logitech-mk270.jpg",
+    imageAlt: "Representative image of a wireless keyboard and mouse set",
+    shortDescription:
+      "A quiet wireless keyboard and mouse set with one small receiver.",
+    description:
+      "A practical set for a desk that is used all day. The keyboard is quiet enough for shared rooms, the mouse is comfortable in either hand, and one USB receiver connects both.",
+    highlights: [
+      "One receiver for keyboard and mouse",
+      "Quiet keys for shared spaces",
+      "Long battery life",
+    ],
+    specs: [
+      { label: "Connection", value: "2.4 GHz wireless, USB receiver" },
+      { label: "Keyboard layout", value: "Full size with number pad" },
+      { label: "Battery", value: "2x AAA (keyboard), 1x AA (mouse)" },
+      { label: "Compatibility", value: "Windows, macOS, ChromeOS" },
+    ],
+  },
+
+  // -------------------------------------------------------------------- Phones
+  {
+    id: "samsung-galaxy-a55",
+    slug: "samsung-galaxy-a55",
+    name: "Samsung Galaxy A55",
+    brand: "Samsung",
+    category: "phones",
+    price: 384500,
+    currency: "RWF",
+    condition: "new",
+    stock: 5,
+    image: "/images/products/samsung-galaxy-a55.jpg",
+    imageAlt: "Representative image of a modern smartphone on a plain surface",
+    shortDescription:
+      "A mid-range phone with a bright screen, a steady camera, and a metal frame.",
+    description:
+      "The Galaxy A55 covers the things most people actually use a phone for: a clear screen outdoors, two-day battery life with careful use, and a camera that behaves well in normal daylight. It also takes a microSD card if you keep a lot of photos.",
+    highlights: [
+      "6.6-inch Super AMOLED display",
+      "50 MP main camera with optical stabilisation",
+      "Expandable storage via microSD",
+    ],
+    specs: [
+      { label: "Display", value: "6.6-inch Super AMOLED, 120 Hz" },
+      { label: "Memory", value: "8 GB RAM" },
+      { label: "Storage", value: "128 GB, microSD expandable" },
+      { label: "Battery", value: "5,000 mAh" },
+      { label: "Water resistance", value: "IP67" },
+    ],
+    isFeatured: true,
+  },
+  {
+    id: "tecno-camon-30",
+    slug: "tecno-camon-30",
+    name: "Tecno Camon 30",
+    brand: "Tecno",
+    category: "phones",
+    price: 297000,
+    currency: "RWF",
+    condition: "new",
+    stock: 3,
+    image: "/images/products/tecno-camon-30.jpg",
+    imageAlt: "Representative image of a large-screen smartphone",
+    shortDescription:
+      "A large-screen phone for photos, video, and long days away from a charger.",
+    description:
+      "The Camon 30 leans towards people who take a lot of photos and watch a lot of video. The screen is big and bright, the battery is generous, and the phone comes with a charger in the box.",
+    highlights: [
+      "Large AMOLED screen",
+      "5,000 mAh battery with fast charging",
+      "50 MP main camera",
+    ],
+    specs: [
+      { label: "Display", value: "6.78-inch AMOLED, 120 Hz" },
+      { label: "Memory", value: "8 GB RAM" },
+      { label: "Storage", value: "256 GB" },
+      { label: "Battery", value: "5,000 mAh, 70 W charging" },
+      { label: "SIM", value: "Dual SIM" },
+    ],
+  },
+  {
+    id: "infinix-hot-50",
+    slug: "infinix-hot-50",
+    name: "Infinix Hot 50",
+    brand: "Infinix",
+    category: "phones",
+    price: 214500,
+    currency: "RWF",
+    condition: "new",
+    stock: 8,
+    image: "/images/products/infinix-hot-50.jpg",
+    imageAlt: "Representative image of a smartphone held in one hand",
+    shortDescription:
+      "An affordable everyday phone with a big screen and a battery that lasts.",
+    description:
+      "A straightforward phone for calls, messaging, mobile money, and social media. It is not built for heavy games, but it is comfortable for daily use and easy on the budget.",
+    highlights: [
+      "6.7-inch display",
+      "5,000 mAh battery",
+      "Dual speakers for calls and video",
+    ],
+    specs: [
+      { label: "Display", value: "6.7-inch IPS, 90 Hz" },
+      { label: "Memory", value: "6 GB RAM" },
+      { label: "Storage", value: "128 GB" },
+      { label: "Battery", value: "5,000 mAh" },
+      { label: "SIM", value: "Dual SIM" },
+    ],
+  },
+  {
+    id: "iphone-13-refurbished",
+    slug: "iphone-13-refurbished",
+    name: "iPhone 13 (refurbished)",
+    brand: "Apple",
+    category: "phones",
+    price: 526000,
+    currency: "RWF",
+    condition: "refurbished",
+    stock: 1,
+    image: "/images/products/iphone-13-refurbished.jpg",
+    imageAlt: "Representative image of a smartphone with a dual camera",
+    shortDescription:
+      "A checked, refurbished iPhone 13 fitted with a new battery.",
+    description:
+      "A refurbished iPhone 13 that has been inspected and fitted with a new battery. It is a good option if you want iOS without paying new-phone prices. The exact condition and warranty terms are confirmed in the shop before purchase.",
+    highlights: [
+      "Inspected and battery replaced",
+      "Dual 12 MP camera system",
+      "Face ID and MagSafe charging",
+    ],
+    specs: [
+      { label: "Display", value: "6.1-inch Super Retina XDR" },
+      { label: "Storage", value: "128 GB" },
+      { label: "Condition", value: "Refurbished, grade A" },
+      { label: "Battery", value: "Replaced during refurbishment" },
+      { label: "Warranty", value: "Confirmed in shop" },
+    ],
+  },
+  {
+    id: "samsung-galaxy-tab-a9",
+    slug: "samsung-galaxy-tab-a9",
+    name: "Samsung Galaxy Tab A9",
+    brand: "Samsung",
+    category: "phones",
+    price: 264500,
+    currency: "RWF",
+    condition: "new",
+    stock: 4,
+    image: "/images/products/samsung-galaxy-tab-a9.jpg",
+    imageAlt: "Representative image of a tablet on a table",
+    shortDescription:
+      "A compact tablet for reading, streaming, and light study work.",
+    description:
+      "The Tab A9 is small enough to carry in a bag and big enough to read on comfortably. It suits streaming, PDFs, and video calls, and it has a headphone jack for wired earphones.",
+    highlights: [
+      "8.7-inch display",
+      "Stereo speakers",
+      "Expandable storage",
+    ],
+    specs: [
+      { label: "Display", value: "8.7-inch, 1340 x 800" },
+      { label: "Memory", value: "4 GB RAM" },
+      { label: "Storage", value: "64 GB, microSD expandable" },
+      { label: "Battery", value: "5,100 mAh" },
+      { label: "Connectivity", value: "Wi-Fi, Bluetooth 5.3" },
+    ],
+  },
+
+  // --------------------------------------------------------------------- Audio
+  {
+    id: "jbl-flip-6",
+    slug: "jbl-flip-6",
+    name: "JBL Flip 6",
+    brand: "JBL",
+    category: "audio",
+    price: 127500,
+    currency: "RWF",
+    condition: "new",
+    stock: 6,
+    image: "/images/products/jbl-flip-6.jpg",
+    imageAlt: "Representative image of a portable Bluetooth speaker",
+    shortDescription:
+      "A portable speaker that is loud enough for a room and happy outdoors.",
+    description:
+      "The Flip 6 is the speaker people borrow for a picnic or a small gathering. It is water resistant, easy to carry, and pairs with a second JBL speaker if you want more sound.",
+    highlights: [
+      "Water and dust resistant",
+      "12 hours of playtime",
+      "Pairs with a second speaker",
+    ],
+    specs: [
+      { label: "Battery life", value: "Up to 12 hours" },
+      { label: "Water resistance", value: "IP67" },
+      { label: "Bluetooth", value: "5.1" },
+      { label: "Weight", value: "0.55 kg" },
+    ],
+    isFeatured: true,
+  },
+  {
+    id: "anker-soundcore-2",
+    slug: "anker-soundcore-2",
+    name: "Anker Soundcore 2",
+    brand: "Anker",
+    category: "audio",
+    price: 61500,
+    currency: "RWF",
+    condition: "new",
+    stock: 2,
+    image: "/images/products/anker-soundcore-2.jpg",
+    imageAlt: "Representative image of a small rectangular Bluetooth speaker",
+    shortDescription:
+      "A small, tough speaker for a desk, a kitchen counter, or a bag.",
+    description:
+      "The Soundcore 2 is an inexpensive speaker that does the basics well. It is small enough to sit on a shelf, the battery runs for a long time between charges, and it handles being knocked about.",
+    highlights: [
+      "Compact and easy to carry",
+      "Long battery life",
+      "Water resistant",
+    ],
+    specs: [
+      { label: "Battery life", value: "Up to 24 hours" },
+      { label: "Water resistance", value: "IPX7" },
+      { label: "Bluetooth", value: "5.0" },
+      { label: "Weight", value: "0.41 kg" },
+    ],
+  },
+  {
+    id: "over-ear-headphones",
+    slug: "over-ear-headphones",
+    name: "Over-Ear Headphones",
+    brand: "Sony",
+    category: "audio",
+    price: 154000,
+    currency: "RWF",
+    condition: "new",
+    stock: 0,
+    image: "/images/products/over-ear-headphones.jpg",
+    imageAlt: "Representative image of over-ear headphones",
+    shortDescription:
+      "Comfortable wireless over-ear headphones with noise cancelling.",
+    description:
+      "A pair for long listening sessions at a desk or on a bus. The ear pads are soft, the noise cancelling takes the edge off engine noise, and there is a cable in the box for when the battery runs out.",
+    highlights: [
+      "Active noise cancelling",
+      "Soft ear pads for long wear",
+      "Wired listening option",
+    ],
+    specs: [
+      { label: "Type", value: "Wireless over-ear" },
+      { label: "Battery life", value: "Up to 30 hours" },
+      { label: "Charging", value: "USB-C" },
+      { label: "Cable", value: "3.5 mm audio cable included" },
+    ],
+  },
+  {
+    id: "oraimo-earbuds",
+    slug: "oraimo-earbuds",
+    name: "Oraimo FreePods",
+    brand: "Oraimo",
+    category: "audio",
+    price: 38500,
+    currency: "RWF",
+    condition: "new",
+    stock: 7,
+    image: "/images/products/oraimo-earbuds.jpg",
+    imageAlt: "Representative image of wireless earbuds in a charging case",
+    shortDescription:
+      "Affordable true wireless earbuds for calls, podcasts, and the commute.",
+    description:
+      "Simple earbuds that are easy to live with. They pair quickly, the case fits in a pocket, and the microphones are clear enough for ordinary phone calls.",
+    highlights: [
+      "True wireless with charging case",
+      "Touch controls",
+      "Clear enough for everyday calls",
+    ],
+    specs: [
+      { label: "Battery life", value: "Up to 6 hours, 24 hours with case" },
+      { label: "Bluetooth", value: "5.3" },
+      { label: "Charging", value: "USB-C" },
+      { label: "Water resistance", value: "IPX5" },
+    ],
+  },
+  {
+    id: "party-speaker",
+    slug: "party-speaker",
+    name: "Party Speaker with Wheels",
+    brand: "JBL",
+    category: "audio",
+    price: 364000,
+    currency: "RWF",
+    condition: "new",
+    stock: 1,
+    image: "/images/products/party-speaker.jpg",
+    imageAlt: "Representative image of a large speaker on wheels",
+    shortDescription:
+      "A big speaker with wheels and a handle for events and gatherings.",
+    description:
+      "Built for a courtyard, a hall, or a small event. The speaker is loud, has a rechargeable battery, and includes a microphone input for announcements or karaoke evenings.",
+    highlights: [
+      "Wheels and a pull handle",
+      "Microphone and guitar inputs",
+      "Rechargeable battery",
+    ],
+    specs: [
+      { label: "Output", value: "Approximately 100 W" },
+      { label: "Battery life", value: "Up to 12 hours" },
+      { label: "Inputs", value: "Bluetooth, USB, microphone, guitar" },
+      { label: "Weight", value: "Approximately 12 kg" },
+    ],
+  },
+
+  // --------------------------------------------------------------------- Power
+  {
+    id: "anker-65w-gan",
+    slug: "anker-65w-gan-charger",
+    name: "Anker 65W GaN Charger",
+    brand: "Anker",
+    category: "power",
+    price: 67500,
+    currency: "RWF",
+    condition: "new",
+    stock: 6,
+    image: "/images/products/anker-65w-gan-charger.jpg",
+    imageAlt: "Representative image of a compact USB-C wall charger",
+    shortDescription:
+      "One small charger for a laptop, phone, and earbuds at the same time.",
+    description:
+      "A GaN charger that replaces a bag of separate adapters. It is small enough for a jacket pocket and has enough output to charge a laptop alongside a phone.",
+    highlights: [
+      "65 W total output",
+      "Two USB-C ports and one USB-A port",
+      "Compact GaN design",
+    ],
+    specs: [
+      { label: "Output", value: "65 W total" },
+      { label: "Ports", value: "2x USB-C, 1x USB-A" },
+      { label: "Technology", value: "GaN II" },
+      { label: "Plug", value: "Type C, includes UK adapter" },
+    ],
+    isFeatured: true,
+  },
+  {
+    id: "baseus-power-bank-20000",
+    slug: "baseus-power-bank-20000",
+    name: "Baseus 20,000 mAh Power Bank",
+    brand: "Baseus",
+    category: "power",
+    price: 52500,
+    currency: "RWF",
+    condition: "new",
+    stock: 5,
+    image: "/images/products/baseus-power-bank-20000.jpg",
+    imageAlt: "Representative image of a power bank with a digital display",
+    shortDescription:
+      "A high-capacity power bank with fast charging and a clear battery display.",
+    description:
+      "Enough capacity for a weekend away from reliable power. The display shows the exact percentage left, and the USB-C port can charge a phone quickly or top up a small laptop.",
+    highlights: [
+      "20,000 mAh capacity",
+      "Digital charge display",
+      "22.5 W fast charging",
+    ],
+    specs: [
+      { label: "Capacity", value: "20,000 mAh" },
+      { label: "Output", value: "22.5 W maximum" },
+      { label: "Ports", value: "1x USB-C, 2x USB-A" },
+      { label: "Weight", value: "Approximately 430 g" },
+    ],
+    isFeatured: true,
+  },
+  {
+    id: "usb-c-cable",
+    slug: "usb-c-braided-cable",
+    name: "USB-C Braided Cable",
+    brand: "Oraimo",
+    category: "power",
+    price: 12500,
+    currency: "RWF",
+    condition: "new",
+    stock: 12,
+    image: "/images/products/usb-c-braided-cable.jpg",
+    imageAlt: "Representative image of a braided USB-C cable",
+    shortDescription:
+      "A two-metre braided cable that survives everyday bag life.",
+    description:
+      "A spare cable for the desk, the car, or the bottom of a bag. The braided sheath holds up better than the thin cables that come in the box, and two metres gives you room to move.",
+    highlights: [
+      "Two-metre length",
+      "Braided sheath",
+      "Supports 60 W charging",
+    ],
+    specs: [
+      { label: "Length", value: "2 metres" },
+      { label: "Connector", value: "USB-C to USB-C" },
+      { label: "Power", value: "Up to 60 W" },
+      { label: "Data", value: "USB 2.0" },
+    ],
+  },
+  {
+    id: "surge-protector",
+    slug: "six-socket-surge-protector",
+    name: "6-Socket Surge Protector",
+    brand: "Baseus",
+    category: "power",
+    price: 27500,
+    currency: "RWF",
+    condition: "new",
+    stock: 0,
+    image: "/images/products/six-socket-surge-protector.jpg",
+    imageAlt: "Representative image of a power strip with several sockets",
+    shortDescription:
+      "A desk power strip with six sockets, USB ports, and surge protection.",
+    description:
+      "Useful when a desk has more plugs than sockets. The strip has a proper switch, a surge-protection rating, and two USB ports for phones and small accessories.",
+    highlights: [
+      "Six protected sockets",
+      "Two USB charging ports",
+      "Main power switch",
+    ],
+    specs: [
+      { label: "Sockets", value: "6 universal sockets" },
+      { label: "USB ports", value: "2x USB-A" },
+      { label: "Cable length", value: "2 metres" },
+      { label: "Protection", value: "Surge and overload" },
+    ],
+  },
+
+  // ---------------------------------------------------------------- Protection
+  {
+    id: "clear-phone-case",
+    slug: "clear-phone-case",
+    name: "Clear Phone Case",
+    brand: "Oraimo",
+    category: "protection",
+    price: 8500,
+    currency: "RWF",
+    condition: "new",
+    stock: 10,
+    image: "/images/products/clear-phone-case.jpg",
+    imageAlt: "Representative image of a phone case beside a smartphone",
+    shortDescription:
+      "A slim clear case with reinforced corners for everyday knocks.",
+    description:
+      "A simple clear case that keeps the phone looking like itself while adding grip and corner protection. Available for common phone models; ask us to match your exact model.",
+    highlights: [
+      "Slim, transparent design",
+      "Reinforced corners",
+      "Raised edge around the camera",
+    ],
+    specs: [
+      { label: "Material", value: "TPU and polycarbonate" },
+      { label: "Finish", value: "Clear" },
+      { label: "Compatibility", value: "Ask for your phone model" },
+    ],
+  },
+  {
+    id: "tempered-glass",
+    slug: "tempered-glass-screen-protector",
+    name: "Tempered Glass Screen Protector",
+    brand: "Oraimo",
+    category: "protection",
+    price: 6000,
+    currency: "RWF",
+    condition: "new",
+    stock: 12,
+    image: "/images/products/tempered-glass-screen-protector.jpg",
+    imageAlt: "Representative image of a phone screen protector",
+    shortDescription:
+      "A 9H tempered glass protector with a fitting kit included.",
+    description:
+      "A straightforward screen protector that takes the scratches and small impacts instead of the phone glass. The pack includes a cleaning cloth, dust stickers, and a guide frame.",
+    highlights: [
+      "9H surface hardness",
+      "Fitting kit included",
+      "Case-friendly edges",
+    ],
+    specs: [
+      { label: "Hardness", value: "9H" },
+      { label: "Thickness", value: "0.33 mm" },
+      { label: "Includes", value: "Cloth, dust stickers, guide frame" },
+    ],
+  },
+  {
+    id: "laptop-sleeve-14",
+    slug: "14-inch-laptop-sleeve",
+    name: '14" Laptop Sleeve',
+    brand: "Baseus",
+    category: "protection",
+    price: 18500,
+    currency: "RWF",
+    condition: "new",
+    stock: 4,
+    image: "/images/products/laptop-sleeve-14.jpg",
+    imageAlt: "Representative image of a padded laptop sleeve",
+    shortDescription:
+      "A padded sleeve with a soft lining and a separate accessory pocket.",
+    description:
+      "A sleeve that goes inside a bigger bag and keeps the laptop away from keys, cables, and water bottles. The outer pocket takes a charger and a mouse.",
+    highlights: [
+      "Soft padded lining",
+      "Separate accessory pocket",
+      "Fits most 14-inch laptops",
+    ],
+    specs: [
+      { label: "Fits", value: "Up to 14-inch laptops" },
+      { label: "Material", value: "Water-resistant fabric" },
+      { label: "Interior", value: "Soft fleece lining" },
+      { label: "Pocket", value: "Front zip pocket" },
+    ],
+  },
+  {
+    id: "tech-backpack",
+    slug: "water-resistant-tech-backpack",
+    name: "Water-Resistant Tech Backpack",
+    brand: "Baseus",
+    category: "protection",
+    price: 42000,
+    currency: "RWF",
+    condition: "new",
+    stock: 2,
+    image: "/images/products/tech-backpack.jpg",
+    imageAlt: "Representative image of a black backpack",
+    shortDescription:
+      "A practical backpack with a padded laptop section and a USB pass-through.",
+    description:
+      "Built for a commute with a laptop, a tablet, and the usual cables. The back panel is padded, the main compartment opens wide, and there is a pass-through for a power bank.",
+    highlights: [
+      "Padded 15.6-inch laptop section",
+      "USB charging pass-through",
+      "Water-resistant outer fabric",
+    ],
+    specs: [
+      { label: "Laptop size", value: "Up to 15.6 inches" },
+      { label: "Capacity", value: "Approximately 20 litres" },
+      { label: "Material", value: "Water-resistant polyester" },
+      { label: "Extra", value: "USB pass-through port" },
+    ],
+  },
+
+  // ------------------------------------------------------------------- Creator
+  {
+    id: "ring-light-18",
+    slug: "18-inch-ring-light",
+    name: '18" Ring Light',
+    brand: "Godox",
+    category: "creator",
+    price: 78500,
+    currency: "RWF",
+    condition: "new",
+    stock: 3,
+    image: "/images/products/ring-light-18.jpg",
+    imageAlt: "Representative image of a ring light on a stand",
+    shortDescription:
+      "A large ring light with warm and cool settings for portraits and video.",
+    description:
+      "An 18-inch ring light gives a soft, even light for a face or a product. The kit includes a stand, a phone holder, and a carry bag, so it can be packed away between shoots.",
+    highlights: [
+      "Three colour temperatures",
+      "Adjustable brightness",
+      "Stand and phone holder included",
+    ],
+    specs: [
+      { label: "Diameter", value: "18 inches" },
+      { label: "Colour temperature", value: "3,200 K to 5,600 K" },
+      { label: "Power", value: "Mains adapter" },
+      { label: "Includes", value: "Stand, phone holder, bag" },
+    ],
+    isFeatured: true,
+  },
+  {
+    id: "led-panel-rgb",
+    slug: "rgb-led-panel",
+    name: "RGB LED Panel",
+    brand: "Godox",
+    category: "creator",
+    price: 94000,
+    currency: "RWF",
+    condition: "new",
+    stock: 4,
+    image: "/images/products/led-panel-rgb.jpg",
+    imageAlt: "Representative image of an LED panel light",
+    shortDescription:
+      "A compact bi-colour LED panel for interviews, products, and streams.",
+    description:
+      "A soft panel light that runs from mains or a battery. It is easy to place on a desk and gives enough light for a talking-head video without flattening the scene.",
+    highlights: [
+      "Bi-colour white light",
+      "Battery or mains power",
+      "Bowens mount for modifiers",
+    ],
+    specs: [
+      { label: "Power", value: "40 W" },
+      { label: "Colour temperature", value: "2,800 K to 6,500 K" },
+      { label: "Battery", value: "Optional NP-F batteries" },
+      { label: "Mount", value: "Bowens" },
+    ],
+  },
+  {
+    id: "tripod-aluminium",
+    slug: "aluminium-tripod",
+    name: "Aluminium Tripod",
+    brand: "Manfrotto",
+    category: "creator",
+    price: 47500,
+    currency: "RWF",
+    condition: "new",
+    stock: 6,
+    image: "/images/products/aluminium-tripod.jpg",
+    imageAlt: "Representative image of a camera tripod",
+    shortDescription:
+      "A stable aluminium tripod with a ball head and a phone adapter.",
+    description:
+      "A tripod that is light enough to carry and steady enough for long exposures. The ball head is quick to adjust, and a phone adapter is included for shooting video with a smartphone.",
+    highlights: [
+      "Aluminium legs with quick locks",
+      "Ball head with spirit level",
+      "Phone adapter included",
+    ],
+    specs: [
+      { label: "Material", value: "Aluminium" },
+      { label: "Maximum height", value: "1.6 metres" },
+      { label: "Folded length", value: "0.55 metres" },
+      { label: "Load capacity", value: "5 kg" },
+    ],
+  },
+  {
+    id: "usb-microphone",
+    slug: "usb-condenser-microphone",
+    name: "USB Condenser Microphone",
+    brand: "Logitech",
+    category: "creator",
+    price: 71500,
+    currency: "RWF",
+    condition: "new",
+    stock: 0,
+    image: "/images/products/usb-condenser-microphone.jpg",
+    imageAlt: "Representative image of a USB microphone on a desk",
+    shortDescription:
+      "A plug-in USB microphone for calls, voice-over, and streaming.",
+    description:
+      "A microphone that works without an audio interface: plug the USB cable into a laptop and it appears as an input. The stand is sturdy, and there is a headphone jack for monitoring.",
+    highlights: [
+      "Cardioid pickup pattern",
+      "Headphone monitoring jack",
+      "No audio interface needed",
+    ],
+    specs: [
+      { label: "Connection", value: "USB-C" },
+      { label: "Pattern", value: "Cardioid" },
+      { label: "Sample rate", value: "24-bit, 96 kHz" },
+      { label: "Mount", value: "Desk stand, 5/8-inch thread" },
+    ],
+  },
+  {
+    id: "light-stand",
+    slug: "streaming-light-stand",
+    name: "Streaming Light Stand",
+    brand: "Godox",
+    category: "creator",
+    price: 31500,
+    currency: "RWF",
+    condition: "new",
+    stock: 5,
+    image: "/images/products/streaming-light-stand.jpg",
+    imageAlt: "Representative image of a light stand in a studio",
+    shortDescription:
+      "A tall, stable stand for lights, microphones, or a phone mount.",
+    description:
+      "A spare stand for a small studio corner. It extends high enough for a standing shot, folds down for storage, and has a standard spigot that fits most lights and mounts.",
+    highlights: [
+      "Extends to 2.1 metres",
+      "Standard 5/8-inch spigot",
+      "Folds for storage",
+    ],
+    specs: [
+      { label: "Maximum height", value: "2.1 metres" },
+      { label: "Folded length", value: "0.8 metres" },
+      { label: "Material", value: "Aluminium" },
+      { label: "Load capacity", value: "3 kg" },
+    ],
+    isFeatured: true,
+  },
+];
