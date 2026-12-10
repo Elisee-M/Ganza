@@ -6,7 +6,7 @@
  * show even before hosting env vars are set. Any detail without a default
  * renders as "To be confirmed" (or hides its link) instead of being invented.
  *
- * Owner-confirmed 2026-12-10: Musanze District, Rwanda; WhatsApp
+ * Owner-confirmed 2026-12-10: Musanze, Rwanda; WhatsApp
  * 0791725886; phone +250 788 254 690; open 24/7; RWF; retail only.
  * (Order assumed as listed: first number WhatsApp, second phone.)
  */
@@ -27,7 +27,7 @@ export const siteConfig = {
   phone: process.env.NEXT_PUBLIC_PHONE_NUMBER || "+250 788 254 690",
   email: process.env.NEXT_PUBLIC_EMAIL ?? "",
   address:
-    process.env.NEXT_PUBLIC_SHOP_ADDRESS || "Musanze District, Rwanda",
+    process.env.NEXT_PUBLIC_SHOP_ADDRESS || "Musanze, Rwanda",
   hours: process.env.NEXT_PUBLIC_SHOP_HOURS || "Open 24/7",
 } as const;
 
