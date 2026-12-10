@@ -46,7 +46,7 @@ npm run start      # serve the production build
 The cart lives in React state only and resets on refresh (Phase 2 adds
 persistence). Ordering is WhatsApp-assisted: the cart and product pages
 build a `wa.me` message to the shop's confirmed WhatsApp number
-(0791725886). Pickup is in Musanze District; there is no delivery yet and
+(0791725886). Pickup is in Musanze; there is no delivery yet and
 no online checkout.
 
 ## Configuration
@@ -63,7 +63,7 @@ NEXT_PUBLIC_SHOP_HOURS=
 ```
 
 Owner-confirmed defaults are coded in `lib/config/site.ts` (WhatsApp,
-phone +250 788 254 690, Musanze District Rwanda, open 24/7) and env vars
+phone +250 788 254 690, Musanze, Rwanda, open 24/7) and env vars
 override them. The email address has not been supplied yet, so email
 renders as "To be confirmed"; no other contact detail is invented.
 
