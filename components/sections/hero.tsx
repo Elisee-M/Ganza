@@ -20,7 +20,7 @@ export function Hero() {
       <Container>
         <div className="max-w-3xl">
           <p className="eyebrow text-plum">
-            Ganza Electronics · Musanze District, Rwanda
+            Ganza Electronics · Musanze, Rwanda
           </p>
           <h1 className="display-hero mt-4">
             Everyday technology, chosen with care.
@@ -85,7 +85,7 @@ export function Hero() {
               </div>
             </div>
           </div>
-          <PriceTag className="absolute right-4 top-4 -rotate-2 sm:right-6 sm:top-6">
+          <PriceTag className="absolute right-4 top-4 max-w-[calc(100%-2rem)] -rotate-2 text-xs sm:right-6 sm:top-6 sm:text-sm">
             New arrivals · Ask us what is in stock
           </PriceTag>
         </div>
