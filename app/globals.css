@@ -36,6 +36,9 @@
   body {
     @apply bg-cream text-ink font-sans antialiased;
     line-height: 1.7;
+    /* Guard against sideways scrolling on small screens; `clip` (unlike
+       `hidden`) does not break position: sticky. */
+    overflow-x: clip;
   }
 
   h1,
