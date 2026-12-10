@@ -161,7 +161,7 @@ export default function ContactPage() {
 
           <p className="text-xs leading-relaxed text-muted">
             Exact directions are shared on WhatsApp — message us and we will
-            point you to the shop in Musanze District. There is no embedded
+            point you to the shop in Musanze. There is no embedded
             map yet.
           </p>
         </div>
