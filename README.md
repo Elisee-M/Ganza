@@ -1,10 +1,17 @@
-# Ganza Electronics
+# HMARC — Computer Sales & Accessories
 
-A calm, warm storefront for a local electronics shop — phones, computers,
-audio, power, protection, and creator gear. This repository contains the
-Phase 1 storefront UI only: static sample data, no backend, no accounts,
-no payments, no admin panel. See `MIRROR.md` for the full build brief and
-`DECISIONS.md` for design and product decisions.
+A calm, warm storefront for a computer sales and accessories shop in
+Musanze, Rwanda — laptops, desktops, monitors, chargers, cases, audio,
+and creator gear. This repository contains the Phase 1 storefront UI only:
+static sample data, no backend, no accounts, no payments, no admin panel.
+See `MIRROR.md` for the original build brief and `DECISIONS.md` for
+design and product decisions.
+
+> **Rebrand note (2026-12-15):** this site was previously "Ganza
+> Electronics". The HMARC version lives on branch `hmarcs` (merged to
+> `master` for deployment). The complete Ganza version is preserved at
+> git tag `ganza-final`. To bring Ganza back in one step:
+> `git checkout ganza-final` (or reset `master` to that tag and push).
 
 > **Sample catalogue.** Product names, prices, stock levels, and photography
 > in this repository are representative sample content for review. They are
@@ -45,8 +52,8 @@ npm run start      # serve the production build
 
 The cart lives in React state only and resets on refresh (Phase 2 adds
 persistence). Ordering is WhatsApp-assisted: the cart and product pages
-build a `wa.me` message to the shop's confirmed WhatsApp number
-(0791725886). Pickup is in Musanze; there is no delivery yet and
+build a `wa.me` message to the shop's contact number
+(07877744131). Pickup is in Musanze; there is no delivery yet and
 no online checkout.
 
 ## Configuration
@@ -62,8 +69,8 @@ NEXT_PUBLIC_SHOP_ADDRESS=
 NEXT_PUBLIC_SHOP_HOURS=
 ```
 
-Owner-confirmed defaults are coded in `lib/config/site.ts` (WhatsApp,
-phone +250 788 254 690, Musanze, Rwanda, open 24/7) and env vars
+Owner-confirmed defaults are coded in `lib/config/site.ts` (phone and
+WhatsApp +250 787 774 431, Musanze, Rwanda, open 24/7) and env vars
 override them. The email address has not been supplied yet, so email
 renders as "To be confirmed"; no other contact detail is invented.
 
@@ -104,11 +111,12 @@ public/
 
 ## Design notes
 
-- Palette derived from the owner's logo: purple `#5B1E8C`, yellow `#F2C500`,
-  on a warm cream base (`app/globals.css`).
+- Palette derived from the HMARC logo: navy `#0A255A`, green `#2DA21C`
+  (accent brightened to `#35B322`), on a light neutral base
+  (`app/globals.css`).
 - Fraunces (display serif) + Manrope (UI sans), self-hosted via Fontsource.
 - Signature detail: a notched price-tag motif (`PriceTag`, `Badge` notch).
-- Multipage layout, 6-up category rail, one deep-purple creator band —
+- Multipage layout, 6-up category rail, one deep-navy creator band —
   deliberately different from the KING reference site.
 
 ## Images

@@ -9,7 +9,7 @@ export function Announcement() {
     <div className="bg-plum text-cream">
       <Container className="flex min-h-9 flex-wrap items-center justify-between gap-x-4 gap-y-1 py-1.5">
         <p className="text-[0.72rem] font-medium tracking-[0.06em] text-cream/90">
-          Phones · Computers · Audio · Creator gear · Open 24/7 in Musanze
+          Computers · Accessories · Audio · Creator gear · Open 24/7 in Musanze
         </p>
         {hasWhatsApp && waHref ? (
           <a

@@ -16,7 +16,7 @@ export function ProductPurchase({ product }: { product: Product }) {
   const stock = getStockState(product.stock);
 
   const waHref = whatsappLink(
-    `Hello Ganza Electronics, I would like to ask about the ${product.name} (${formatPrice(product.price)}). Is it available?`,
+    `Hello HMARC, I would like to ask about the ${product.name} (${formatPrice(product.price)}). Is it available?`,
   );
 
   if (!stock.available) {

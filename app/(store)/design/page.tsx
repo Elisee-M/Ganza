@@ -10,7 +10,7 @@ import { Select } from "@/components/ui/select";
 
 export const metadata: Metadata = {
   title: "Design system",
-  description: "Internal style guide for the Ganza Electronics storefront.",
+  description: "Internal style guide for the HMARC storefront.",
   robots: { index: false, follow: false },
 };
 

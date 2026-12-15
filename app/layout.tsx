@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   ),
   title: {
-    default: "Ganza Electronics",
-    template: "%s | Ganza Electronics",
+    default: "HMARC — Computer Sales & Accessories",
+    template: "%s | HMARC",
   },
   description:
-    "Phones, computers, audio, power, protection, and creator gear from a local electronics shop. Clear prices and straightforward advice.",
+    "Computer sales and accessories in Musanze, Rwanda — laptops, desktops, monitors, chargers, cases, audio, and creator gear. Clear prices and straightforward advice.",
 };
 
 export default function RootLayout({

@@ -44,7 +44,7 @@ export default function ShopPage() {
         <p className="eyebrow text-plum">Sample catalogue</p>
         <h1 className="display-section mt-2">The shop</h1>
         <p className="mt-3 text-base leading-relaxed text-muted">
-          Everything Ganza stocks, in one place. Prices and stock levels are
+          Computers and accessories, in one place. Prices and stock levels are
           sample values for review; ask us to confirm the real thing.
         </p>
       </div>

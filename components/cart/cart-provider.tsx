@@ -134,7 +134,7 @@ export function buildOrderMessage(items: CartItem[], subtotal: number): string {
   );
 
   return [
-    "Hello Ganza Electronics, I would like to ask about this order:",
+    "Hello HMARC, I would like to ask about this order:",
     "",
     ...lines,
     "",

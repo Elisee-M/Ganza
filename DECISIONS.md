@@ -1,7 +1,29 @@
 # DECISIONS.md
 
-Decisions, assumptions, and open questions for the Ganza Electronics
-storefront build. Phase 0 + Phase 1 only, per `MIRROR.md`.
+Decisions, assumptions, and open questions for the storefront build
+(Phase 0 + Phase 1 per `MIRROR.md`, rebranded below).
+
+## Rebrand: Ganza Electronics → HMARC (2026-12-15)
+
+- The owner replaced the shop identity: **HMARC — Computer Sales &
+  Accessories**, contact **07877744131** (used for both phone and
+  WhatsApp; displayed as +250 787 774 431).
+- New logo supplied at the project root (`HMARC Eco-Tech Computer
+  Logo.png`, 2172×724). Colours sampled from it: navy `#0A255A`,
+  green `#2DA21C`. Palette tokens were remapped to navy/green
+  (accent brightened to `#35B322` for WCAG AA on navy/ink).
+- App assets derived from the supplied logo without redrawing:
+  `public/brand/hmarcs-logo.png` (full lockup, footer),
+  `public/brand/hmarcs-mark.png` (cropped monitor/leaf icon, header),
+  `app/icon.png` (favicon).
+- Catalogue structure, routes, location (Musanze, Rwanda), 24/7 hours,
+  pickup-only and retail-only copy are unchanged. Featured picks were
+  switched to a computer-focused set of eight.
+- **Reversibility:** the complete Ganza version is preserved at git tag
+  `ganza-final` (and on branch `master` history). The rebrand was made
+  on branch `hmarcs` as one big commit, then merged to `master` for
+  deployment. Restore Ganza with `git checkout ganza-final`, or reset
+  `master` to that tag and push.
 
 ## Logo (Phase 0 check)
 

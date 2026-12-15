@@ -20,7 +20,7 @@ import {
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Ganza Electronics about stock, prices, setup advice, or after-sales support. Phone, WhatsApp, email, and enquiry form.",
+    "Contact HMARC about stock, prices, setup advice, or after-sales support. Phone, WhatsApp, email, and enquiry form.",
   alternates: { canonical: "/contact" },
 };
 

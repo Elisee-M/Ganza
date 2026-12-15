@@ -21,8 +21,9 @@ export function SiteFooter() {
           <div>
             <Logo variant="footer" />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-cream/80">
-              A local shop for phones, computers, audio, power, protection, and
-              creator gear. We take the time to help you choose.
+              Computer sales and accessories in Musanze, Rwanda. Laptops,
+              desktops, monitors, and everyday accessories. We take the time
+              to help you choose.
             </p>
           </div>
 
@@ -121,11 +122,11 @@ export function SiteFooter() {
           <p className="max-w-3xl text-xs leading-relaxed text-cream/70">
             Sample catalogue for review. Product availability, prices, and
             contact details will be confirmed before launch. Product names and
-            brands belong to their respective owners; Ganza Electronics is not
-            an authorised dealer.
+            brands belong to their respective owners; HMARC is not an
+            authorised dealer.
           </p>
           <p className="mt-4 text-xs text-cream/60">
-            © {year} Ganza Electronics. All rights reserved.
+            © {year} HMARC. All rights reserved.
           </p>
         </div>
       </Container>

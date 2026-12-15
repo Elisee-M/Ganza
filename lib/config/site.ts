@@ -6,25 +6,25 @@
  * show even before hosting env vars are set. Any detail without a default
  * renders as "To be confirmed" (or hides its link) instead of being invented.
  *
- * Owner-confirmed 2026-12-10: Musanze, Rwanda; WhatsApp
- * 0791725886; phone +250 788 254 690; open 24/7; RWF; retail only.
- * (Order assumed as listed: first number WhatsApp, second phone.)
+ * HMARC (from 2026-12-15; previously Ganza Electronics, preserved at
+ * git tag `ganza-final` / branch `master`): Musanze, Rwanda; contact
+ * 07877744131 for both phone and WhatsApp; open 24/7; RWF; retail only.
  */
 
 const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "";
 const rawWhatsApp =
-  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "250791725886";
+  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "250787774431";
 
 export const siteConfig = {
-  name: "Ganza Electronics",
-  shortName: "Ganza",
-  tagline: "Everyday technology, chosen with care.",
+  name: "HMARC",
+  shortName: "HMARC",
+  tagline: "Computer sales and accessories, chosen with care.",
   description:
-    "Phones, computers, audio, power, protection, and creator gear from a local electronics shop. Clear prices, straightforward advice, and support after the sale.",
+    "Computer sales and accessories in Musanze, Rwanda — laptops, desktops, monitors, chargers, cases, audio, and creator gear. Clear prices, straightforward advice, and support after the sale.",
   siteUrl: rawSiteUrl.replace(/\/$/, ""),
   currency: "RWF" as const,
   whatsapp: rawWhatsApp.replace(/\D/g, ""),
-  phone: process.env.NEXT_PUBLIC_PHONE_NUMBER || "+250 788 254 690",
+  phone: process.env.NEXT_PUBLIC_PHONE_NUMBER || "+250 787 774 431",
   email: process.env.NEXT_PUBLIC_EMAIL ?? "",
   address:
     process.env.NEXT_PUBLIC_SHOP_ADDRESS || "Musanze, Rwanda",

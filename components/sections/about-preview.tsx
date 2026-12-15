@@ -24,8 +24,8 @@ export function AboutPreview() {
               A local shop you can actually talk to.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted">
-              Ganza Electronics is a neighbourhood shop for everyday technology.
-              We stock a small, useful range rather than everything, and we would
+              HMARC is a computer sales and accessories shop in Musanze. We
+              stock a small, useful range rather than everything, and we would
               rather explain the difference between two options than rush a sale.
             </p>
             <p className="mt-3 text-base leading-relaxed text-muted">
@@ -36,7 +36,7 @@ export function AboutPreview() {
               href="/about"
               className={buttonStyles({ variant: "secondary", className: "group mt-7" })}
             >
-              More about Ganza
+              More about HMARC
               <ArrowRight
                 className="size-4 transition-transform duration-200 group-hover:translate-x-0.5"
                 strokeWidth={1.75}

@@ -1,20 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand palette, derived from the owner's logo:
-     purple #5B1E8C and yellow #F2C500. */
-  --color-ink: #2b1533;
-  --color-plum: #5b1e8c;
-  --color-plum-deep: #43146a;
-  --color-yellow: #f2c500;
-  --color-yellow-deep: #d4ab00;
-  --color-yellow-soft: #fdf1c4;
-  --color-cream: #faf6ec;
+  /* Brand palette, derived from the HMARC logo:
+     navy #0A255A and green #2DA21C. Token names are kept from the
+     previous design system; the accent is brightened slightly
+     (#35B322) so green text on navy and navy text on green both
+     meet WCAG AA. */
+  --color-ink: #0a1f3d;
+  --color-plum: #0a255a;
+  --color-plum-deep: #071a42;
+  --color-yellow: #35b322;
+  --color-yellow-deep: #2da21c;
+  --color-yellow-soft: #eaf6dc;
+  --color-cream: #f7f8f3;
   --color-paper: #ffffff;
-  --color-lilac: #f4eef8;
-  --color-muted: #675b6e;
-  --color-line: #e8dfd2;
-  --color-success: #2f6b4f;
+  --color-lilac: #ecf1f7;
+  --color-muted: #5b6b7e;
+  --color-line: #dfe6ee;
+  --color-success: #2f7d4f;
   --color-danger: #a33a2b;
 
   --font-sans: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
@@ -24,7 +27,7 @@
   --radius-card: 18px;
   --radius-media: 22px;
 
-  --shadow-float: 0 24px 60px -24px rgb(43 21 51 / 0.35);
+  --shadow-float: 0 24px 60px -24px rgb(10 31 61 / 0.35);
 }
 
 @layer base {

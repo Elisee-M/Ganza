@@ -12,7 +12,7 @@ import { siteConfig } from "@/lib/config/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Ganza Electronics is a local shop for phones, computers, audio, power, protection, and creator gear. What we stock and how we help.",
+    "HMARC is a computer sales and accessories shop in Musanze, Rwanda. What we stock and how we help.",
   alternates: { canonical: "/about" },
 };
 
@@ -44,14 +44,14 @@ export default function AboutPage() {
 
         <div className="mt-6 grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
           <div className="max-w-xl">
-            <p className="eyebrow text-plum">About Ganza</p>
+            <p className="eyebrow text-plum">About HMARC</p>
             <h1 className="display-hero mt-3">
               A local shop you can actually talk to.
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-muted">
-              Ganza Electronics is a neighbourhood shop for the technology people
-              use every day: a laptop for study, a phone that lasts, a speaker for
-              the sitting room, a light for recording.
+              HMARC is a neighbourhood computer shop: a laptop for study, a
+              steady desktop for work, a good monitor, chargers, and the
+              accessories that keep them running.
             </p>
             <p className="mt-3 text-base leading-relaxed text-muted">
               We keep the range small and useful. When something is not right for

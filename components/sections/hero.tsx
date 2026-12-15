@@ -20,15 +20,15 @@ export function Hero() {
       <Container>
         <div className="max-w-3xl">
           <p className="eyebrow text-plum">
-            Ganza Electronics · Musanze, Rwanda
+            HMARC · Musanze, Rwanda
           </p>
           <h1 className="display-hero mt-4">
-            Everyday technology, chosen with care.
+            Computers and accessories, chosen with care.
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
-            Shop phones, computers, audio, and creator gear from a team that takes
-            the time to help you choose. Clear prices, straightforward advice, and
-            support after the sale.
+            Buy laptops, desktops, monitors, and the accessories that go with
+            them, from a team that takes the time to help you choose. Clear
+            prices, straightforward advice, and support after the sale.
           </p>
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
@@ -79,8 +79,8 @@ export function Hero() {
                   A shelf of sensible choices
                 </p>
                 <p className="mt-0.5 text-xs leading-relaxed text-muted">
-                  Laptops, phones, speakers, and the small things that make them
-                  work together.
+                  Laptops, monitors, chargers, and the small things that make
+                  them work together.
                 </p>
               </div>
             </div>

@@ -23,7 +23,7 @@ export const footerShopLinks: NavItem[] = [
 ];
 
 export const footerQuickLinks: NavItem[] = [
-  { label: "About Ganza", href: "/about" },
+  { label: "About HMARC", href: "/about" },
   { label: "Contact", href: "/contact" },
   { label: "Your cart", href: "/shop" },
 ];

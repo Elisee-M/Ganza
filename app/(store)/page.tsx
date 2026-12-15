@@ -9,10 +9,10 @@ import { ContactCta } from "@/components/sections/contact-cta";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Ganza Electronics — Everyday technology, chosen with care",
+    absolute: "HMARC — Computer Sales & Accessories in Musanze, Rwanda",
   },
   description:
-    "Shop phones, computers, audio, power, protection, and creator gear from a local electronics shop. Clear prices, straightforward advice, and support after the sale.",
+    "Computer sales and accessories in Musanze, Rwanda — laptops, desktops, monitors, chargers, cases, audio, and creator gear. Clear prices, straightforward advice, and support after the sale.",
   alternates: { canonical: "/" },
 };
 

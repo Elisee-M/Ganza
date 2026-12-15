@@ -8,7 +8,7 @@ interface PriceTagProps {
 }
 
 /**
- * The signature Ganza price tag: a notched paper tag with a punched hole.
+ * The signature HMARC price tag: a notched paper tag with a punched hole.
  * Used for the hero note, featured labels, and quiet highlights.
  */
 export function PriceTag({ children, tone = "yellow", className }: PriceTagProps) {

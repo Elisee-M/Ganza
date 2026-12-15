@@ -98,6 +98,7 @@ export const products: Product[] = [
       { label: "Display", value: "14-inch Full HD" },
       { label: "Weight", value: "Approximately 1.4 kg" },
     ],
+    isFeatured: true,
   },
   {
     id: "monitor-24-ips",
@@ -127,6 +128,7 @@ export const products: Product[] = [
       { label: "Ports", value: "1x HDMI, 1x DisplayPort" },
       { label: "VESA mount", value: "100 x 100 mm" },
     ],
+    isFeatured: true,
   },
   {
     id: "logitech-mk270",
@@ -155,6 +157,7 @@ export const products: Product[] = [
       { label: "Battery", value: "2x AAA (keyboard), 1x AA (mouse)" },
       { label: "Compatibility", value: "Windows, macOS, ChromeOS" },
     ],
+    isFeatured: true,
   },
 
   // -------------------------------------------------------------------- Phones
@@ -186,7 +189,6 @@ export const products: Product[] = [
       { label: "Battery", value: "5,000 mAh" },
       { label: "Water resistance", value: "IP67" },
     ],
-    isFeatured: true,
   },
   {
     id: "tecno-camon-30",
@@ -333,7 +335,6 @@ export const products: Product[] = [
       { label: "Bluetooth", value: "5.1" },
       { label: "Weight", value: "0.55 kg" },
     ],
-    isFeatured: true,
   },
   {
     id: "anker-soundcore-2",
@@ -817,6 +818,5 @@ export const products: Product[] = [
       { label: "Material", value: "Aluminium" },
       { label: "Load capacity", value: "3 kg" },
     ],
-    isFeatured: true,
   },
 ];

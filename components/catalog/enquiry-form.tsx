@@ -77,7 +77,7 @@ export function EnquiryForm() {
     }
 
     const composed = [
-      `Hello Ganza Electronics,`,
+      `Hello HMARC,`,
       "",
       `Name: ${values.name.trim()}`,
       `Contact: ${values.contact.trim()}`,
