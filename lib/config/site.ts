@@ -6,8 +6,8 @@
  * show even before hosting env vars are set. Any detail without a default
  * renders as "To be confirmed" (or hides its link) instead of being invented.
  *
- * HMARC (from 2026-12-15; previously Ganza Electronics, preserved at
- * git tag `ganza-final` / branch `master`): Musanze, Rwanda; contact
+ * HMARC (from 2026-12-15; previous version preserved at git tag
+ * `ganza-final`): Musanze, Rwanda; contact
  * 07877744131 for both phone and WhatsApp; open 24/7; RWF; retail only.
  */
 
