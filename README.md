@@ -7,10 +7,10 @@ static sample data, no backend, no accounts, no payments, no admin panel.
 See `MIRROR.md` for the original build brief and `DECISIONS.md` for
 design and product decisions.
 
-> **Rebrand note (2026-12-15):** this site was previously "Ganza
-> Electronics". The HMARC version lives on branch `hmarcs` (merged to
-> `master` for deployment). The complete Ganza version is preserved at
-> git tag `ganza-final`. To bring Ganza back in one step:
+> **Rebrand note (2026-12-15):** this site was previously branded
+> differently. The HMARC version lives on branch `hmarcs` (merged to
+> `master` for deployment). The previous version is preserved at git
+> tag `ganza-final`. To bring that version back in one step:
 > `git checkout ganza-final` (or reset `master` to that tag and push).
 
 > **Sample catalogue.** Product names, prices, stock levels, and photography
