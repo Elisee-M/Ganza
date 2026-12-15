@@ -25,7 +25,7 @@ Decisions, assumptions, and open questions for the storefront build
   deployment. Restore Ganza with `git checkout ganza-final`, or reset
   `master` to that tag and push.
 
-## Logo (Phase 0 check)
+## Logo (Phase 0 check — historical, previous brand)
 
 - The brief expected `logo.png` in the project root. The owner supplied
   `ganza-logo.png` (full lockup) and `ganza-icon.svg` (the "G" mark).
@@ -43,15 +43,13 @@ Decisions, assumptions, and open questions for the storefront build
   purple/yellow on transparency, and its yellow "ELECTRONICS" bar is not
   readable directly on the purple footer background.
 
-## Owner-confirmed details (2026-12-10)
+## Owner-confirmed details (2026-12-10, updated by the HMARC rebrand)
 
 - **Location:** Musanze, Rwanda (no street address supplied yet; use this
   short form everywhere on the site).
-- **WhatsApp:** 0791725886 → `250791725886` for `wa.me` links.
-- **Phone:** +250 788 254 690.
-  - Assumption: numbers assigned in the order listed by the owner
-    (first = WhatsApp, second = phone). Swap the two defaults in
-    `lib/config/site.ts` if reversed.
+- **WhatsApp:** 07877744131 → `250787774431` for `wa.me` links.
+- **Phone:** +250 787 774 431 (same number as WhatsApp — the only
+  contact supplied for HMARC).
 - **Hours:** open 24/7.
 - **Delivery:** none yet — pickup in store only.
 - **Warranty:** no warranty page yet; warranty/returns wording being prepared.
@@ -78,8 +76,8 @@ Payment methods were not clearly specified ("all that payments") and are
    pickup only, warranty information being prepared, payment methods
    confirmed in shop. Product accordions repeat this honestly.
 4. **Language: English only** — confirmed by owner.
-5. **Shop name styling:** "Ganza Electronics" in copy; the logo itself
-   reads "GANZA". Header wordmark uses title case.
+5. **Shop name styling:** "HMARC" in copy and in the logo lockup.
+   Header shows the monitor/leaf mark beside a bold HMARC wordmark.
 6. **Cart is in-memory only** (resets on refresh) per brief §11 Phase 1.
    Persistence is Phase 2.
 7. **Enquiry form** validates client-side and prepares a WhatsApp message;
