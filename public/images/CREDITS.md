@@ -1,7 +1,7 @@
 # Image credits
 
 All photography in this sample storefront is representative stock imagery,
-downloaded and stored locally. No image shows the real Ganza shop, staff,
+downloaded and stored locally. No image shows the real HMARC shop, staff,
 or customers. Product photos show the same type of product named in the
 catalogue; the exact model may differ. Replace with real product photos
 before launch.
